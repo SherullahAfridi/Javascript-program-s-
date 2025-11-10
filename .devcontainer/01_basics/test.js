@@ -1,2 +1,5 @@
-console.log("Sherullah")
-console.log("Hello, Codespaces! JavaScript is working 🎉");
+
+console.log("Hello JavaScript!");
+let x = 5;
+let y = 10;
+console.log("Sum is:", x + y);
